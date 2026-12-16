@@ -55,10 +55,10 @@ telco-churn-analysis/
 ├── data/
 │   ├── telco_customer_churn_raw.csv
 │   ├── telco_customer_churn_clean.csv
-│   └── Telco_Churn_Cleaned.xlsx      # cleaned data + live summary, cleaning log, data dictionary
+      # cleaned data + live summary, cleaning log, data dictionary
 ├── python/churn_analysis.py      # cleaning + analysis + charts
 ├── sql/churn_analysis.sql        # 12 business queries (MySQL)
-├── powerbi/POWER_BI_GUIDE.md     # dashboard build steps + DAX
+├── dashboard build steps + DAX
 ├── images/                       # charts
 └── README.md
 ```
