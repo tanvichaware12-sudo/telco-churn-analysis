@@ -53,13 +53,12 @@ A telecom company is losing customers. Management wants to know:
 ```
 telco-churn-analysis/
 ├── data/
-│   ├── telco_customer_churn_raw.csv
-│   ├── telco_customer_churn_clean.csv
-      # cleaned data + live summary, cleaning log, data dictionary
-├── python/churn_analysis.py      # cleaning + analysis + charts
-├── sql/churn_analysis.sql        # 12 business queries (MySQL)
-├── dashboard build steps + DAX
-├── images/                       # charts
+│   ├── telco_customer_churn_raw.csv     # original dataset
+│   └── telco_customer_churn_clean.csv   # cleaned data
+├── python/churn_analysis.py             # cleaning + analysis + charts
+├── sql/churn_analysis.sql               # 12 business queries (MySQL)
+├── powerbi/                             # Power BI dashboard
+├── images/                              # charts + dashboard screenshots
 └── README.md
 ```
 
