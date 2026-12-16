@@ -1,6 +1,8 @@
 # 📉 Telco Customer Churn Analysis
+![Dashboard Page 1](images/dashboard_page1.png.png)
+![Dashboard Page 2](images/dashboard_page2.png.png)
 
-**Tools:** SQL (MySQL) · Python (pandas, matplotlib) · Power BI
+**Tools:** Excel · SQL (MySQL) · Python (pandas, matplotlib) · Power BI
 **Dataset:** [IBM Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn): 7,043 customers, 21 columns
 
 ## 🎯 Business Problem
